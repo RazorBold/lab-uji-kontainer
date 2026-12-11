@@ -1,0 +1,27 @@
+# Semua diabaikan, kecuali yang didaftarkan di bawah.
+# Dataset, zip Roboflow, dan foto TIDAK masuk repo (lisensi pihak ketiga + ukuran besar).
+/*
+!/.gitignore
+!/.dockerignore
+!/Dockerfile
+!/docker-compose.yml
+!/requirements.txt
+!/README.md
+!/*.py
+!/configs/
+!/runs/
+/runs/*
+!/runs/container-damage-v2/
+/runs/container-damage-v2/*
+!/runs/container-damage-v2/weights/
+/runs/container-damage-v2/weights/*
+!/runs/container-damage-v2/weights/best.pt
+!/runs/container-locator-v2/
+/runs/container-locator-v2/*
+!/runs/container-locator-v2/weights/
+/runs/container-locator-v2/weights/*
+!/runs/container-locator-v2/weights/best.pt
+!/label_perbaikan/
+/label_perbaikan/labels/*
+!/label_perbaikan/labels/.gitkeep
+__pycache__/

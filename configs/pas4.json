@@ -1,0 +1,22 @@
+{
+  "model": "runs/container-damage-v2/weights/best.pt",
+  "imgsz": 1280,
+  "conf_deformation": 0.13,
+  "conf_rust": 0.08,
+  "iou": 0.3,
+  "min_area": 0,
+  "max_area": 25,
+  "max_det": 300,
+  "agnostic": false,
+  "tta": false,
+  "show_classes": [
+    "penyok",
+    "karat"
+  ],
+  "line_width": 3,
+  "show_conf": true,
+  "use_locator": false,
+  "locator_conf": 0.1,
+  "crop_pad": 3,
+  "show_container": true
+}

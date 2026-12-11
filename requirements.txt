@@ -1,0 +1,8 @@
+# Untuk menjalankan app.py. Torch diinstal terpisah (lihat Dockerfile / README).
+ultralytics==8.4.215
+gradio==6.33.0
+gradio_image_annotation==0.5.6
+opencv-python-headless
+pandas
+numpy
+pyyaml

@@ -1,0 +1,8 @@
+*
+!app.py
+!label_store.py
+!predict.py
+!requirements.txt
+!configs/
+!runs/container-damage-v2/weights/best.pt
+!runs/container-locator-v2/weights/best.pt
