@@ -31,10 +31,10 @@ git pull && docker compose up -d --build   # perbarui
 | `runs/` | Model (`*/weights/best.pt`). Model terbaru otomatis paling atas di aplikasi. | Ya, sudah ada di repo |
 | `configs/` | Preset pengaturan | Ya, sudah ada di repo |
 | `label_perbaikan/` | Label hasil tab "Perbaiki label" | Ya, terisi saat dipakai |
-| `aiscanner/foto_bagus/` | Foto untuk tab "Perbaiki label" dan daftar foto contoh | Opsional, salin sendiri |
-| `dataset_gabungan/` | Label lama dan foto test, untuk tab "Label asli" dan "Uji ke semua foto test" | Opsional, salin sendiri |
+| `data/foto_bagus/` | 109 foto kontainer untuk tab "Perbaiki label" dan daftar foto contoh | Sudah ada di repo |
+| `data/dataset_gabungan/` | 64 foto berlabel (label lama) dan pembagian train/val/test, untuk tab "Label asli" dan "Uji ke semua foto test" | Sudah ada di repo |
 
-Foto dan dataset tidak ada di repo ini. Tanpa folder opsional, aplikasi tetap jalan: foto bisa diunggah langsung dari browser.
+Dataset Roboflow Universe tidak ada di repo ini, hanya dibutuhkan untuk training.
 
 Port bisa diubah di `docker-compose.yml` (bagian `ports`). Port di dalam container tetap 7860.
 

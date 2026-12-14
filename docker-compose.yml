@@ -12,6 +12,6 @@ services:
       - ./label_perbaikan:/app/label_perbaikan
       # model: taruh best.pt baru di runs/<nama>/weights/ tanpa perlu build ulang
       - ./runs:/app/runs
-      # opsional: foto untuk tab "Perbaiki label" dan foto contoh (salin sendiri ke VM)
-      - ./aiscanner/foto_bagus:/app/aiscanner/foto_bagus
-      - ./dataset_gabungan:/app/dataset_gabungan
+      # foto untuk tab "Perbaiki label" dan foto contoh, plus label lama (ikut di repo, folder data/)
+      - ./data/foto_bagus:/app/aiscanner/foto_bagus
+      - ./data/dataset_gabungan:/app/dataset_gabungan
